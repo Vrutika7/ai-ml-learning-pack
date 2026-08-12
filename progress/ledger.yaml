@@ -1,0 +1,4 @@
+# Machine-readable progress ledger. Prefer tools/update_progress.py
+# over hand-editing so writes stay validated and atomic.
+
+weeks: {}

@@ -1,0 +1,131 @@
+# Playlist metadata for the primary reference used in Phase 3.
+#
+# Automated fetch of the playlist page did not return enumerable per-video
+# titles/positions (YouTube playlist contents render client-side). Per the
+# no-invented-metadata rule, every entry below is topic-level and marked
+# needs-manual-check. See VERIFY-PLAYLIST.md for the one-time manual pass
+# that upgrades these to verified entries (fill in real title/video_id/
+# position/duration and flip verification_status to `verified`).
+#
+# access_date is the date this file was last checked against the live
+# playlist by a human or automated tool.
+
+playlist:
+  title: "Machine Learning Playlist (Hindi) — Krish Naik"
+  url: https://www.youtube.com/playlist?list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+  channel: Krish Naik
+  label: primary
+  access_date: "2026-08-12"
+  verification_status: needs-manual-check
+
+entries:
+  - topic: "Introduction to Machine Learning Algorithms"
+    maps_to_week: 13
+    known_first_video: true
+    url: https://www.youtube.com/watch?v=7uwa9aPbBRU
+    title: "Introduction To Machine Learning Algorithms In Hindi"
+    position: 1
+    verification_status: verified   # URL and title given directly in the source prompt
+    access_date: "2026-08-12"
+    label: primary
+
+  - topic: "Train/validation/test split and cross-validation"
+    maps_to_week: 14
+    url: https://www.youtube.com/playlist?list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+    title: null
+    position: null
+    verification_status: needs-manual-check
+    label: primary
+
+  - topic: "Simple and multiple linear regression"
+    maps_to_week: 15
+    url: https://www.youtube.com/playlist?list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+    title: null
+    position: null
+    verification_status: needs-manual-check
+    label: primary
+
+  - topic: "Regression metrics: MAE, MSE, RMSE, R-squared, adjusted R-squared"
+    maps_to_week: 16
+    url: https://www.youtube.com/playlist?list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+    title: null
+    position: null
+    verification_status: needs-manual-check
+    label: primary
+
+  - topic: "Ridge and Lasso regularization"
+    maps_to_week: 17
+    url: https://www.youtube.com/playlist?list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+    title: null
+    position: null
+    verification_status: needs-manual-check
+    label: primary
+
+  - topic: "Logistic regression"
+    maps_to_week: 18
+    url: https://www.youtube.com/playlist?list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+    title: null
+    position: null
+    verification_status: needs-manual-check
+    label: primary
+
+  - topic: "Naive Bayes"
+    maps_to_week: 19
+    url: https://www.youtube.com/playlist?list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+    title: null
+    position: null
+    verification_status: needs-manual-check
+    label: primary
+
+  - topic: "Decision trees, pre-pruning and post-pruning"
+    maps_to_week: 20
+    url: https://www.youtube.com/playlist?list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+    title: null
+    position: null
+    verification_status: needs-manual-check
+    label: primary
+
+  - topic: "Random forest regression and classification"
+    maps_to_week: 21
+    url: https://www.youtube.com/playlist?list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+    title: null
+    position: null
+    verification_status: needs-manual-check
+    label: primary
+
+  - topic: "Support vector regression"
+    maps_to_week: 22
+    url: https://www.youtube.com/playlist?list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+    title: null
+    position: null
+    verification_status: needs-manual-check
+    label: primary
+
+companion_repositories:
+  - name: Machine-Learning-Algorithms-Materials
+    url: https://github.com/krishnaik06/Machine-Learning-Algorithms-Materials
+    label: official-companion
+    access_date: "2026-08-12"
+    verification_status: verified
+    notes: >
+      Confirms the minimum core ML sequence (regression, classification,
+      ensembles, metrics, validation, pruning) used to anchor Phase 3.
+      Contains PDFs and notebooks; not copied into this repo, only linked.
+
+  - name: Complete-RoadMap-To-Learn-AI
+    url: https://github.com/krishnaik06/Complete-RoadMap-To-Learn-AI
+    label: official-companion
+    access_date: "2026-08-12"
+    verification_status: verified
+    notes: >
+      Used to extend the path beyond classical ML into deep learning,
+      GenAI, and agentic AI phases (Phases 4-6 of this pack).
+
+  - name: Perfect-Roadmap-To-Learn-Data-Science-In-2025
+    url: https://github.com/krishnaik06/Perfect-Roadmap-To-Learn-Data-Science-In-2025
+    label: official-companion
+    access_date: "2026-08-12"
+    verification_status: verified
+    notes: >
+      Used to extend the path through Python foundations, statistics,
+      databases, and MLOps (Phases 1, 2, and 6 of this pack).

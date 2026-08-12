@@ -1,0 +1,63 @@
+# Editable assumptions about the learner. tools/*.py and generated week
+# content read this file so you can tune the plan without touching code.
+# Change any value and re-run `python tools/build_dashboard.py`.
+
+learner:
+  starting_level: absolute-beginner   # absolute-beginner | some-python | some-ml
+  prior_computer_familiarity: basic
+
+goal:
+  target: job-or-portfolio-ready-advanced-ai-ml-practitioner
+  timeline_weeks: 48
+
+schedule:
+  weekly_effort_hours: 10
+  minimum_viable_hours: 6
+  stretch_hours: 15
+  review_week_interval: 4          # every 4th week is a lighter review/integration week
+
+languages:
+  notes_and_code: english
+  video_language_ok: [english, hindi]
+
+budget:
+  preference: free-first
+  paid_apis_required: false        # every paid tool/API in this pack must have a free/local fallback
+
+hardware:
+  compute: cpu-first
+  optional_gpu: [google-colab, kaggle]
+
+tooling:
+  programming_language: python-3.11+
+  package_manager_preference: uv    # falls back to venv+pip if uv is unavailable
+  local_llm: ollama-optional
+
+learning_style:
+  - theory-hints-not-textbook-chapters
+  - deliberate-hands-on-labs
+  - small-projects
+  - written-notes-in-own-words
+  - retrieval-practice
+  - periodic-capstones
+
+progress_tracking:
+  - git-commits
+  - github-issues-projects-compatible-markdown
+  - checklists
+  - machine-readable-ledger   # progress/ledger.yaml
+
+primary_reference: krish-naik-hindi-ml-playlist
+
+license:
+  original_code_and_templates: MIT
+
+notes:
+  - "This file holds editable defaults, not hard constraints. If you already
+     know Python, skip Phase 1's basics and spend the freed hours on stretch
+     tasks or moving Phase 3 labs earlier — update curriculum.yaml's
+     `status` fields via tools/update_progress.py rather than deleting weeks."
+  - "All defaults above match the generator prompt's Section 1 defaults as
+     of the pack's creation date. Update `timeline_weeks` and effort values
+     first if your pace differs; the dashboard and adaptation suggestions
+     read from here."

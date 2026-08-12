@@ -1,0 +1,38 @@
+name: validate
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install package (base + dev)
+        run: python -m pip install --upgrade pip && pip install -e ".[dev]"
+
+      - name: Syntax check (compile every tracked .py file)
+        run: python -m compileall -q tools tests
+
+      - name: Lint (ruff)
+        run: ruff check tools tests
+
+      - name: Unit tests
+        run: pytest -q
+
+      - name: Curriculum + pack validation
+        run: python tools/validate_pack.py
+
+      # Note: this intentionally does NOT run a generic external-link
+      # checker. validate_pack.py's link check only follows *internal*,
+      # repository-relative Markdown links — external URLs (including the
+      # Krish Naik YouTube playlist) are skipped entirely, so CI never
+      # fails just because YouTube blocks automated bot requests, per this
+      # pack's own rule (see resources/README.md).

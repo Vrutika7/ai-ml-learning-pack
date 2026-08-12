@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.uv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+*.env.local
+*.key
+*.pem
+
+# Data & model artifacts (never commit large or raw data)
+data/raw/
+data/external/
+*.csv.gz
+*.parquet
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+mlruns/
+mlartifacts/
+*.sqlite3
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Generated backups from tools/ (idempotent generator safety copies)
+*.bak.*
