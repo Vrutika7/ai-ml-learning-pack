@@ -52,6 +52,17 @@ dev = [
   "mypy>=1.9",
 ]
 
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+# This repo is a curriculum + generator pack, not a library - the only
+# importable code is tools/ (used by tests/ and the CLI commands in
+# START-HERE.md). Declaring it explicitly avoids setuptools trying to
+# auto-discover weeks/, templates/, tests/, etc. as packages.
+packages = ["tools"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 
